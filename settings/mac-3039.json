@@ -1,0 +1,39 @@
+{
+ "cross": {
+  "value": "white",
+  "at": ""
+ },
+ "hold": {
+  "value": "DF",
+  "at": ""
+ },
+ "f2l": {
+  "value": {
+   "metronome": true,
+   "pace": 2.5,
+   "alarm": false,
+   "only": true
+  },
+  "at": ""
+ },
+ "wv": {
+  "value": [
+   "WV1",
+   "WV2",
+   "WV3",
+   "WV4",
+   "WV5",
+   "WV6",
+   "WV7",
+   "WV8",
+   "WV9",
+   "WV10",
+   "WV13"
+  ],
+  "at": ""
+ },
+ "2gll": {
+  "value": null,
+  "at": ""
+ }
+}
